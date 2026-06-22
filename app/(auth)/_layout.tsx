@@ -1,6 +1,7 @@
 import { Stack } from "expo-router";
-import "../global.css";
-
-export default function RootLayout() {
+import React from "react";
+const Authlayout = () => {
   return <Stack screenOptions={{ headerShown: false }} />;
-}
+};
+
+export default Authlayout;

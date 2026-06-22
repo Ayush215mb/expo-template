@@ -1,0 +1,1 @@
+react native expo template set up with nativewind to use directly after cloning
